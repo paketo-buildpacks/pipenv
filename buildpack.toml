@@ -14,19 +14,6 @@ api = "0.7"
   pre-package = "./scripts/build.sh --target linux/amd64 --target linux/arm64"
 
   [[metadata.dependencies]]
-    checksum = "sha256:4d59c8d5facbb68eb1cdc84ce16640d122601fdb5c655a6803903b3ed2b14a25"
-    cpe = "cpe:2.3:a:python-pipenv:pipenv:2026.12.5:*:*:*:*:python:*:*"
-    id = "pipenv"
-    licenses = ["JSON", "MIT", "MIT-0", "MIT-advertising", "MIT-feh"]
-    name = "Pipenv"
-    purl = "pkg:generic/pipenv@2026.12.5?checksum=4d59c8d5facbb68eb1cdc84ce16640d122601fdb5c655a6803903b3ed2b14a25&download_url=https://files.pythonhosted.org/packages/a2/69/f845421d44b731af74bffda1ec131e75ead478c90ce9d16537c42c7bd699/pipenv-2026.12.5.tar.gz"
-    source = "https://files.pythonhosted.org/packages/a2/69/f845421d44b731af74bffda1ec131e75ead478c90ce9d16537c42c7bd699/pipenv-2026.12.5.tar.gz"
-    source-checksum = "sha256:4d59c8d5facbb68eb1cdc84ce16640d122601fdb5c655a6803903b3ed2b14a25"
-    stacks = ["*"]
-    uri = "https://files.pythonhosted.org/packages/a2/69/f845421d44b731af74bffda1ec131e75ead478c90ce9d16537c42c7bd699/pipenv-2026.12.5.tar.gz"
-    version = "2026.12.5"
-
-  [[metadata.dependencies]]
     checksum = "sha256:055a826e9d9e304028b9045300c9bb17dc95d344605eed2c0193b3ac15d26f0d"
     cpe = "cpe:2.3:a:python-pipenv:pipenv:2026.12.6:*:*:*:*:python:*:*"
     id = "pipenv"
@@ -38,6 +25,19 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://files.pythonhosted.org/packages/6e/90/0f5f8e84a4ee4d238bce5060a49e968be3176a8a43d0a89f880dee08bc8d/pipenv-2026.12.6.tar.gz"
     version = "2026.12.6"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:690999e7e784404d9a6f0a4213588e81aaeac208c8d0e35d839a8cf060557f91"
+    cpe = "cpe:2.3:a:python-pipenv:pipenv:2026.13.0:*:*:*:*:python:*:*"
+    id = "pipenv"
+    licenses = ["JSON", "MIT", "MIT-0", "MIT-advertising", "MIT-feh"]
+    name = "Pipenv"
+    purl = "pkg:generic/pipenv@2026.13.0?checksum=690999e7e784404d9a6f0a4213588e81aaeac208c8d0e35d839a8cf060557f91&download_url=https://files.pythonhosted.org/packages/48/30/b26ce5a15054f3e0b04313cb1e989fc1bc63ef093d19ac93e797311e7c6a/pipenv-2026.13.0.tar.gz"
+    source = "https://files.pythonhosted.org/packages/48/30/b26ce5a15054f3e0b04313cb1e989fc1bc63ef093d19ac93e797311e7c6a/pipenv-2026.13.0.tar.gz"
+    source-checksum = "sha256:690999e7e784404d9a6f0a4213588e81aaeac208c8d0e35d839a8cf060557f91"
+    stacks = ["*"]
+    uri = "https://files.pythonhosted.org/packages/48/30/b26ce5a15054f3e0b04313cb1e989fc1bc63ef093d19ac93e797311e7c6a/pipenv-2026.13.0.tar.gz"
+    version = "2026.13.0"
 
   [[metadata.dependency-constraints]]
     constraint = "*"
